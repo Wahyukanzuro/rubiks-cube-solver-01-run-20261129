@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/Wahyukanzuro/rubiks-cube-solver-01-run-20261129/rank.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129)
 [![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/Wahyukanzuro/rubiks-cube-solver-01-run-20261129/reward.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129)
 
-Optimal HTM Rubik's Cube solver for the [rubiks-cube-solver-01-run-20261129](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129) competition on make.fun. Two-phase search over 12 views with a shared node budget; practice score 715,552 / 1,000,000.
+Optimal HTM Rubik's Cube solver for the [rubiks-cube-solver-01-run-20261129](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129) competition on make.fun. Two-phase search over 12 views with a shared node budget; practice score 828,887 / 1,000,000.
 
 ## Usage
 
